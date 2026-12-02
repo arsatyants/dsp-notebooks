@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "jupyter.kernels.excludePythonEnvironments": [
+    "/home/linuxbrew/.linuxbrew/bin/python3",
+    "/home/linuxbrew/.linuxbrew/bin/python3.14"
+  ]
+}
