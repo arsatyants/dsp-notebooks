@@ -50,6 +50,7 @@ The notebooks refer to each other. For example, LoRa's processing gain is compar
 4. Numbered simulation sections. Each has plots and printed theory-vs-simulation checks.
 5. A comparison with the other notebooks.
 6. **Things to try** ("Что покрутить" in the Russian version): parameter changes that show where things break.
+7. **Appendix: a worked example by hand** (in the notebooks that cover a modulation: basics, CDMA, OFDM, LTE, LoRa, OcuSync, OTFS, Zak-OTFS, AFDM, OCDM, OTSM). A few bits go through the same modulator, channel and demodulator at toy size (4–8 samples), and every sum, product and division is printed with its numbers, so the whole path can be followed with a calculator. Each step ends with a check against the NumPy version.
 
 ## Running
 
