@@ -32,6 +32,14 @@ Russian versions: [comparison_ru.png](assets/comparison_ru.png) · [doppler_ru.p
 | [English](notebooks/ocdm_sim_en.ipynb) · [Русский](notebooks/ocdm_sim.ipynb) | **OCDM** | Chirp basis and the discrete Fresnel transform (Φ = FᴴΓF), why OCDM with MMSE equals SC-FDE exactly, uncoded BER vs. OFDM in EVA, partial-band interference, delay–Doppler coupling under high Doppler, PAPR |
 | [English](notebooks/otsm_sim_en.ipynb) · [Русский](notebooks/otsm_sim.ipynb) | **OTSM / ODDM** | Walsh functions and a multiplier-free modulator, the delay–sequency channel (same singular values as OTFS), OTSM vs. OTFS BER, ODDM's RRC pulse: out-of-band emission and DD-plane orthogonality; series wrap-up table |
 
+## Cryptography
+
+A separate folder, [crypto/](crypto/), covers post-quantum cryptography in the same style.
+
+| Notebook | Topic | What you'll see |
+|---|---|---|
+| [English](crypto/pqc_sim_en.ipynb) · [Русский](crypto/pqc_sim.ipynb) | **Post-quantum cryptography** | Lattices: good vs. bad bases and Babai rounding, LWE with and without noise, ML-KEM with real parameters (K-PKE, compression, the FO transform with implicit rejection), decryption noise vs. q/4, the NTT, ML-DSA (Fiat–Shamir with aborts, 4.25 attempts per signature) and why aborts stop key leakage, Falcon's Gaussian sampler vs. the NTRUSign leak. Hash-based: Lamport, WOTS+ and its checksum, XMSS and state reuse, SLH-DSA sizes and FORS security vs. the number of signatures. Codes: Prange ISD, Classic McEliece on a binary Goppa code (Niederreiter, Euclid decoding), HQC noise. Multivariate: UOV and the Kipnis–Shamir invariant for balanced OV. Isogenies: CSIDH on p = 419 with its isogeny graph, why SIKE fell. Quantum: Shor's period finding as an FFT, Grover simulation and AES key sizes. Hybrid X25519 + ML-KEM-768 as in TLS 1.3; a size summary |
+
 The notebooks refer to each other. For example, LoRa's processing gain is compared with DSSS, and the turbo code (in the LTE and turbo notebooks) is benchmarked against the LDPC code at the same rate and block length.
 
 ## Structure of each notebook
